@@ -9,16 +9,16 @@ export function CartProvider({ children }) {
 
 
   const addToCart = (product) => {
-    setCart(() => {
+    setCart((prevCart) => {
 
       // checking of item already exist in cart: 
-      const isExist = preview.find(() => item.id === product.id)
+      const isExist = prevCart.find((item) => item.id === product.id)
       if (isExist) {
-        return preview.map((item) => item.id === product.id
+        return prevCart.map((item) => item.id === product.id
           ? { ...item, qty: item.qty + 1 } : item);
       }
 
-      return [...preview, { ...product, qty: 1 }]
+      return [...prevCart, { ...product, qty: 1 }]
     })
   }
 
