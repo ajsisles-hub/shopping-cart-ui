@@ -61,19 +61,18 @@
       "image": "images/product-6.png"
     },
     {
-      "id": "QAoP9PVS7no"
-    },
-    {
       "id": "mehkrCy3ut4",
       "name": "Sample Product",
       "description": "Sample description",
+      "image": "images/product-6.png",
       "price": 10
     },
     {
+      "id": "CZBx86HQSxQ",
       "name": "Sample Product 2",
       "description": "Sample description 2",
-      "price": 3.25,
-      "id": "CZBx86HQSxQ"
+      "image": "images/product-6.png",
+      "price": 3.25
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
