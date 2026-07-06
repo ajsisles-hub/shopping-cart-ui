@@ -1,7 +1,10 @@
 import React from 'react'
 import ProductList from './ProductList'
+import { useCart } from '../context/CartContext'
 
 const ProductCard = ({ product }) => {
+
+  const { addToCart } = useCart();
   return (
     <div
       className='bg-white rounded-lg shadow p-4 flex flex-col'>
@@ -14,7 +17,15 @@ const ProductCard = ({ product }) => {
       <h2 className="text-xl font-semibold">{product.name}</h2>
       <p className="text-gray-600">${product.price}</p>
       <p className="text-gray text-sm">{product.description}</p>
+
+      <button onClick={() => addToCart(product)}
+        className="bg-blue-600 text-white mt-3 px-4 py-2 
+      rounded transition">
+        Add to Cart
+      </button>
+
     </div>
+
 
 
   )
